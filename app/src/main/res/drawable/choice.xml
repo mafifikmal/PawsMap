@@ -1,0 +1,4 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true" android:drawable="@drawable/badge"/>
+    <item android:drawable="@drawable/field"/>
+</selector>
